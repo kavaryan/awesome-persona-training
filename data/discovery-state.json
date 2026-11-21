@@ -1,5 +1,5 @@
 {
-  "citation_offset": 26,
+  "citation_offset": 30,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -185,30 +185,30 @@
     },
     "cd71aba82dda7e09": {
       "citing_page": 1,
-      "citing_total": 6,
-      "reference_offset": 50,
-      "references_total": 62,
+      "citing_total": 7,
+      "reference_offset": 0,
+      "references_total": 80,
       "status": "ok"
     },
     "ce12f687b534d7a3": {
-      "citing_page": 2,
-      "citing_total": 118,
+      "citing_page": 3,
+      "citing_total": 175,
       "reference_offset": 0,
-      "references_total": 40,
+      "references_total": 50,
       "status": "ok"
     },
     "d2b6e086db775d47": {
-      "citing_page": 2,
-      "citing_total": 403,
+      "citing_page": 3,
+      "citing_total": 501,
       "reference_offset": 0,
-      "references_total": 29,
+      "references_total": 38,
       "status": "ok"
     },
     "daf5289156feae47": {
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 23,
+      "references_total": 44,
       "status": "ok"
     },
     "db39672e2899064e": {
@@ -281,8 +281,8 @@
     "historical:\"assistant persona\" alignment": 3,
     "historical:\"character training\" AND (LLM OR \"language models\")": 7,
     "historical:\"character\" \"constitution\"": 7,
-    "historical:\"character\" \"reward hacking\"": 7,
-    "historical:\"character\" \"values\" \"language models\"": 7,
+    "historical:\"character\" \"reward hacking\"": 9,
+    "historical:\"character\" \"values\" \"language models\"": 9,
     "historical:\"ethical personas\"": 1,
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 9,
     "historical:\"inoculation prompting\"": 1,
@@ -292,10 +292,10 @@
     "historical:\"persona vectors\"": 9,
     "historical:\"persona\" \"constitutional\"": 7,
     "historical:\"persona\" \"drift\"": 9,
-    "historical:\"persona\" \"emergent misalignment\"": 7,
+    "historical:\"persona\" \"emergent misalignment\"": 1,
     "historical:\"persona\" \"generalization\"": 9,
     "historical:\"persona\" \"honesty\"": 9,
-    "historical:\"persona\" \"pretraining\"": 7,
+    "historical:\"persona\" \"pretraining\"": 9,
     "historical:\"personality\" \"alignment\"": 6,
     "historical:\"personality\" \"fine-tuning\" \"safety\"": 7,
     "historical:\"self-fulfilling\" AND misalignment": 9,
@@ -305,5 +305,5 @@
     "historical:\"virtue\" \"training\" \"language models\"": 9,
     "historical:\"warmth\" \"sycophancy\"": 7
   },
-  "query_offset": 4
+  "query_offset": 16
 }
