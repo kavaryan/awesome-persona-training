@@ -1,5 +1,5 @@
 {
-  "citation_offset": 30,
+  "citation_offset": 34,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -215,28 +215,28 @@
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 11,
+      "references_total": 16,
       "status": "ok"
     },
     "de5b923b12da8e36": {
-      "citing_page": 2,
-      "citing_total": 63,
+      "citing_page": 3,
+      "citing_total": 106,
       "reference_offset": 0,
-      "references_total": 29,
+      "references_total": 39,
       "status": "ok"
     },
     "deb1ed94acd85108": {
       "citing_page": 1,
       "citing_total": 1,
       "reference_offset": 0,
-      "references_total": 17,
+      "references_total": 29,
       "status": "ok"
     },
     "e36f447b1ea9f5d6": {
       "citing_page": 1,
       "citing_total": 1,
       "reference_offset": 0,
-      "references_total": 16,
+      "references_total": 32,
       "status": "ok"
     },
     "e400ac939c63e6a4": {
@@ -276,7 +276,7 @@
     }
   },
   "pages": {
-    "historical:\"alignment generalization\" AND values": 1,
+    "historical:\"alignment generalization\" AND values": 3,
     "historical:\"assistant axis\"": 4,
     "historical:\"assistant persona\" alignment": 3,
     "historical:\"character training\" AND (LLM OR \"language models\")": 7,
@@ -286,7 +286,7 @@
     "historical:\"ethical personas\"": 1,
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 9,
     "historical:\"inoculation prompting\"": 1,
-    "historical:\"moral\" \"self-reflection\" \"language models\"": 7,
+    "historical:\"moral\" \"self-reflection\" \"language models\"": 9,
     "historical:\"persona selection\"": 1,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
     "historical:\"persona vectors\"": 9,
@@ -296,7 +296,7 @@
     "historical:\"persona\" \"generalization\"": 9,
     "historical:\"persona\" \"honesty\"": 9,
     "historical:\"persona\" \"pretraining\"": 9,
-    "historical:\"personality\" \"alignment\"": 6,
+    "historical:\"personality\" \"alignment\"": 8,
     "historical:\"personality\" \"fine-tuning\" \"safety\"": 7,
     "historical:\"self-fulfilling\" AND misalignment": 9,
     "historical:\"split personality training\"": 1,
@@ -305,5 +305,5 @@
     "historical:\"virtue\" \"training\" \"language models\"": 9,
     "historical:\"warmth\" \"sycophancy\"": 7
   },
-  "query_offset": 16
+  "query_offset": 0
 }
