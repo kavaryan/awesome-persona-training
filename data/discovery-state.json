@@ -1,5 +1,5 @@
 {
-  "citation_offset": 34,
+  "citation_offset": 38,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -243,28 +243,28 @@
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 9,
+      "references_total": 12,
       "status": "ok"
     },
     "e458888475fa5825": {
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 18,
+      "references_total": 35,
       "status": "ok"
     },
     "ebab5164ae69f186": {
-      "citing_page": 2,
-      "citing_total": 144,
+      "citing_page": 3,
+      "citing_total": 167,
       "reference_offset": 0,
-      "references_total": 37,
+      "references_total": 47,
       "status": "ok"
     },
     "f8ea34f8b8f3fba8": {
       "citing_page": 1,
       "citing_total": 1,
       "reference_offset": 0,
-      "references_total": 23,
+      "references_total": 35,
       "status": "ok"
     },
     "f94b4040ff4e55d6": {
@@ -279,7 +279,7 @@
     "historical:\"alignment generalization\" AND values": 3,
     "historical:\"assistant axis\"": 4,
     "historical:\"assistant persona\" alignment": 3,
-    "historical:\"character training\" AND (LLM OR \"language models\")": 7,
+    "historical:\"character training\" AND (LLM OR \"language models\")": 1,
     "historical:\"character\" \"constitution\"": 7,
     "historical:\"character\" \"reward hacking\"": 9,
     "historical:\"character\" \"values\" \"language models\"": 9,
@@ -287,10 +287,10 @@
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 9,
     "historical:\"inoculation prompting\"": 1,
     "historical:\"moral\" \"self-reflection\" \"language models\"": 9,
-    "historical:\"persona selection\"": 1,
+    "historical:\"persona selection\"": 3,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
     "historical:\"persona vectors\"": 9,
-    "historical:\"persona\" \"constitutional\"": 7,
+    "historical:\"persona\" \"constitutional\"": 9,
     "historical:\"persona\" \"drift\"": 9,
     "historical:\"persona\" \"emergent misalignment\"": 1,
     "historical:\"persona\" \"generalization\"": 9,
@@ -303,7 +303,7 @@
     "historical:\"subliminal learning\"": 8,
     "historical:\"value training\" AND \"language models\"": 5,
     "historical:\"virtue\" \"training\" \"language models\"": 9,
-    "historical:\"warmth\" \"sycophancy\"": 7
+    "historical:\"warmth\" \"sycophancy\"": 9
   },
-  "query_offset": 0
+  "query_offset": 12
 }
