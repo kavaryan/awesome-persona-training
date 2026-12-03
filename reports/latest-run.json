@@ -1,252 +1,225 @@
 {
   "accepted": 0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "downloaded": 0,
   "events": [
     {
       "candidates": 50,
       "channel": "openalex",
-      "page": 1,
-      "query": "\"ethical personas\"",
+      "page": 7,
+      "query": "\"value training\" AND \"language models\"",
       "since": null,
       "status": "ok",
-      "total": 97
+      "total": 1815
     },
     {
-      "candidates": 47,
+      "candidates": 50,
       "channel": "openalex",
-      "page": 2,
-      "query": "\"ethical personas\"",
+      "page": 8,
+      "query": "\"value training\" AND \"language models\"",
       "since": null,
       "status": "ok",
-      "total": 97
+      "total": 1815
     },
     {
-      "candidates": 50,
+      "candidates": 1,
       "channel": "openalex",
       "page": 1,
-      "query": "\"character\" \"values\" \"language models\"",
-      "since": "2026-11-11",
+      "query": "\"alignment generalization\" AND values",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 3058
+      "total": 1
     },
     {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 2,
-      "query": "\"character\" \"values\" \"language models\"",
-      "since": "2026-11-11",
-      "status": "ok",
-      "total": 3058
-    },
-    {
-      "candidates": 50,
+      "candidates": 1,
       "channel": "openalex",
       "page": 1,
-      "query": "\"persona\" \"generalization\"",
-      "since": "2026-11-11",
+      "query": "\"split personality training\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 257
-    },
-    {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 2,
-      "query": "\"persona\" \"generalization\"",
-      "since": "2026-11-11",
-      "status": "ok",
-      "total": 257
-    },
-    {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 1,
-      "query": "\"assistant axis\"",
-      "since": null,
-      "status": "ok",
-      "total": 180
-    },
-    {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 2,
-      "query": "\"assistant axis\"",
-      "since": null,
-      "status": "ok",
-      "total": 180
-    },
-    {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 1,
-      "query": "\"personality\" \"alignment\"",
-      "since": "2026-11-11",
-      "status": "ok",
-      "total": 1547
-    },
-    {
-      "candidates": 50,
-      "channel": "openalex",
-      "page": 2,
-      "query": "\"personality\" \"alignment\"",
-      "since": "2026-11-11",
-      "status": "ok",
-      "total": 1547
-    },
-    {
-      "candidates": 16,
-      "channel": "openalex",
-      "page": 1,
-      "query": "\"subliminal learning\"",
-      "since": "2026-11-11",
-      "status": "ok",
-      "total": 16
+      "total": 1
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 11,
-      "query": "\"persona\" \"honesty\"",
+      "query": "\"self-fulfilling\" AND misalignment",
       "since": null,
       "status": "ok",
-      "total": 25266
+      "total": 1876
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 12,
-      "query": "\"persona\" \"honesty\"",
+      "query": "\"self-fulfilling\" AND misalignment",
       "since": null,
       "status": "ok",
-      "total": 25266
+      "total": 1876
+    },
+    {
+      "candidates": 18,
+      "channel": "openalex",
+      "page": 1,
+      "query": "\"character training\" AND (LLM OR \"language models\")",
+      "since": "2026-11-12",
+      "status": "ok",
+      "total": 18
+    },
+    {
+      "candidates": 3,
+      "channel": "openalex",
+      "page": 1,
+      "query": "\"persona training\" AND (LLM OR \"language models\")",
+      "since": "2026-11-12",
+      "status": "ok",
+      "total": 3
+    },
+    {
+      "candidates": 50,
+      "channel": "openalex",
+      "page": 5,
+      "query": "\"assistant persona\" alignment",
+      "since": null,
+      "status": "ok",
+      "total": 286
+    },
+    {
+      "candidates": 36,
+      "channel": "openalex",
+      "page": 6,
+      "query": "\"assistant persona\" alignment",
+      "since": null,
+      "status": "ok",
+      "total": 286
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 1,
-      "query": "\"character\" \"constitution\"",
-      "since": "2026-11-11",
+      "query": "\"persona\" \"constitutional\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 1385
+      "total": 306
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 2,
-      "query": "\"character\" \"constitution\"",
-      "since": "2026-11-11",
+      "query": "\"persona\" \"constitutional\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 1385
+      "total": 306
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 1,
-      "query": "\"identity\" \"finetuning\" \"misalignment\"",
-      "since": "2026-11-11",
+      "query": "\"persona\" \"pretraining\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 85
+      "total": 208
     },
     {
-      "candidates": 35,
+      "candidates": 50,
       "channel": "openalex",
       "page": 2,
-      "query": "\"identity\" \"finetuning\" \"misalignment\"",
-      "since": "2026-11-11",
+      "query": "\"persona\" \"pretraining\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 85
+      "total": 208
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 11,
-      "query": "\"persona\" \"drift\"",
+      "query": "\"persona vectors\"",
       "since": null,
       "status": "ok",
-      "total": 28374
+      "total": 724
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 12,
-      "query": "\"persona\" \"drift\"",
+      "query": "\"persona vectors\"",
       "since": null,
       "status": "ok",
-      "total": 28374
+      "total": 724
     },
     {
-      "candidates": 42,
+      "candidates": 24,
       "channel": "openalex",
       "page": 1,
-      "query": "\"moral\" \"self-reflection\" \"language models\"",
-      "since": "2026-11-11",
+      "query": "\"persona selection\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 42
+      "total": 24
     },
     {
       "candidates": 50,
       "channel": "openalex",
       "page": 1,
-      "query": "\"virtue\" \"training\" \"language models\"",
-      "since": "2026-11-11",
+      "query": "\"character\" \"reward hacking\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 186
+      "total": 95
     },
     {
-      "candidates": 50,
+      "candidates": 45,
       "channel": "openalex",
       "page": 2,
-      "query": "\"virtue\" \"training\" \"language models\"",
-      "since": "2026-11-11",
+      "query": "\"character\" \"reward hacking\"",
+      "since": "2026-11-12",
       "status": "ok",
-      "total": 186
+      "total": 95
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"persona\" site:far.ai",
+      "query": "\"character training\" site:forum.effectivealtruism.org",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"character training\" site:library.sparai.org",
+      "query": "\"persona\" \"training\" site:modelraising.ai",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"persona\" site:research.google",
+      "query": "\"persona\" \"safety\" site:alignment.dev",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"persona\" site:deepmind.google",
+      "query": "\"persona\" site:alignment.org",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"persona\" site:openai.com",
+      "query": "\"character training\" alignment",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"character\" \"alignment\" site:alignmentresearchcenter.org",
+      "query": "\"persona training\" safety",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"character training\" site:arxiv.org",
+      "query": "\"assistant persona\" finetuning",
       "status": "error"
     },
     {
       "channel": "web",
       "error": "Web search unconfigured: set BRAVE_API_KEY or SERPER_API_KEY",
-      "query": "\"persona\" \"safety\" site:aclanthology.org",
+      "query": "\"persona\" \"constitution\" training",
       "status": "error"
     },
     {
@@ -298,50 +271,50 @@
       "status": "ok"
     },
     {
-      "candidates": 97,
-      "channel": "citations",
-      "citing_page": 4,
-      "citing_total": 183,
-      "reference_offset": 50,
-      "references_total": 52,
-      "seed": "ce12f687b534d7a3",
-      "status": "ok"
-    },
-    {
       "candidates": 86,
       "channel": "citations",
-      "citing_page": 4,
-      "citing_total": 523,
+      "citing_page": 1,
+      "citing_total": 144,
       "reference_offset": 0,
-      "references_total": 38,
-      "seed": "d2b6e086db775d47",
+      "references_total": 43,
+      "seed": "de5b923b12da8e36",
       "status": "ok"
     },
     {
-      "candidates": 44,
+      "candidates": 36,
       "channel": "citations",
       "citing_page": 1,
-      "citing_total": 0,
-      "reference_offset": 50,
-      "references_total": 54,
-      "seed": "daf5289156feae47",
+      "citing_total": 2,
+      "reference_offset": 0,
+      "references_total": 39,
+      "seed": "deb1ed94acd85108",
+      "status": "ok"
+    },
+    {
+      "candidates": 35,
+      "channel": "citations",
+      "citing_page": 1,
+      "citing_total": 1,
+      "reference_offset": 0,
+      "references_total": 36,
+      "seed": "e36f447b1ea9f5d6",
       "status": "ok"
     },
     {
       "candidates": 15,
       "channel": "citations",
       "citing_page": 1,
-      "citing_total": 1,
+      "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 17,
-      "seed": "db39672e2899064e",
+      "references_total": 15,
+      "seed": "e400ac939c63e6a4",
       "status": "ok"
     }
   ],
   "judge": "not-configured",
   "judge_errors": [],
   "judged": 0,
-  "pending": 15814,
-  "requests": 42,
+  "pending": 16136,
+  "requests": 39,
   "status": "degraded"
 }

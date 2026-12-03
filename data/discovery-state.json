@@ -1,5 +1,5 @@
 {
-  "citation_offset": 31,
+  "citation_offset": 35,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -219,31 +219,31 @@
       "status": "ok"
     },
     "de5b923b12da8e36": {
-      "citing_page": 3,
-      "citing_total": 106,
+      "citing_page": 1,
+      "citing_total": 144,
       "reference_offset": 0,
-      "references_total": 39,
+      "references_total": 43,
       "status": "ok"
     },
     "deb1ed94acd85108": {
       "citing_page": 1,
-      "citing_total": 1,
+      "citing_total": 2,
       "reference_offset": 0,
-      "references_total": 29,
+      "references_total": 39,
       "status": "ok"
     },
     "e36f447b1ea9f5d6": {
       "citing_page": 1,
       "citing_total": 1,
       "reference_offset": 0,
-      "references_total": 32,
+      "references_total": 36,
       "status": "ok"
     },
     "e400ac939c63e6a4": {
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 12,
+      "references_total": 15,
       "status": "ok"
     },
     "e458888475fa5825": {
@@ -278,7 +278,7 @@
   "pages": {
     "historical:\"alignment generalization\" AND values": 1,
     "historical:\"assistant axis\"": 3,
-    "historical:\"assistant persona\" alignment": 5,
+    "historical:\"assistant persona\" alignment": 1,
     "historical:\"character training\" AND (LLM OR \"language models\")": 3,
     "historical:\"character\" \"constitution\"": 9,
     "historical:\"character\" \"reward hacking\"": 11,
@@ -289,7 +289,7 @@
     "historical:\"moral\" \"self-reflection\" \"language models\"": 11,
     "historical:\"persona selection\"": 5,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
-    "historical:\"persona vectors\"": 11,
+    "historical:\"persona vectors\"": 13,
     "historical:\"persona\" \"constitutional\"": 11,
     "historical:\"persona\" \"drift\"": 13,
     "historical:\"persona\" \"emergent misalignment\"": 3,
@@ -298,12 +298,12 @@
     "historical:\"persona\" \"pretraining\"": 11,
     "historical:\"personality\" \"alignment\"": 10,
     "historical:\"personality\" \"fine-tuning\" \"safety\"": 9,
-    "historical:\"self-fulfilling\" AND misalignment": 11,
+    "historical:\"self-fulfilling\" AND misalignment": 13,
     "historical:\"split personality training\"": 1,
     "historical:\"subliminal learning\"": 10,
-    "historical:\"value training\" AND \"language models\"": 7,
+    "historical:\"value training\" AND \"language models\"": 9,
     "historical:\"virtue\" \"training\" \"language models\"": 11,
     "historical:\"warmth\" \"sycophancy\"": 11
   },
-  "query_offset": 24
+  "query_offset": 8
 }
