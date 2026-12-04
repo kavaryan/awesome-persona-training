@@ -1,5 +1,5 @@
 {
-  "citation_offset": 35,
+  "citation_offset": 0,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -250,28 +250,28 @@
       "citing_page": 1,
       "citing_total": 0,
       "reference_offset": 0,
-      "references_total": 35,
+      "references_total": 37,
       "status": "ok"
     },
     "ebab5164ae69f186": {
-      "citing_page": 3,
-      "citing_total": 167,
+      "citing_page": 4,
+      "citing_total": 200,
       "reference_offset": 0,
-      "references_total": 47,
+      "references_total": 49,
       "status": "ok"
     },
     "f8ea34f8b8f3fba8": {
       "citing_page": 1,
       "citing_total": 1,
       "reference_offset": 0,
-      "references_total": 35,
+      "references_total": 38,
       "status": "ok"
     },
     "f94b4040ff4e55d6": {
       "citing_page": 1,
       "citing_total": 17,
       "reference_offset": 0,
-      "references_total": 30,
+      "references_total": 31,
       "status": "ok"
     }
   },
@@ -285,7 +285,7 @@
     "historical:\"character\" \"values\" \"language models\"": 11,
     "historical:\"ethical personas\"": 1,
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 11,
-    "historical:\"inoculation prompting\"": 3,
+    "historical:\"inoculation prompting\"": 1,
     "historical:\"moral\" \"self-reflection\" \"language models\"": 11,
     "historical:\"persona selection\"": 5,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
@@ -293,17 +293,17 @@
     "historical:\"persona\" \"constitutional\"": 11,
     "historical:\"persona\" \"drift\"": 13,
     "historical:\"persona\" \"emergent misalignment\"": 3,
-    "historical:\"persona\" \"generalization\"": 11,
+    "historical:\"persona\" \"generalization\"": 13,
     "historical:\"persona\" \"honesty\"": 13,
     "historical:\"persona\" \"pretraining\"": 11,
     "historical:\"personality\" \"alignment\"": 10,
-    "historical:\"personality\" \"fine-tuning\" \"safety\"": 9,
+    "historical:\"personality\" \"fine-tuning\" \"safety\"": 11,
     "historical:\"self-fulfilling\" AND misalignment": 13,
     "historical:\"split personality training\"": 1,
-    "historical:\"subliminal learning\"": 10,
+    "historical:\"subliminal learning\"": 12,
     "historical:\"value training\" AND \"language models\"": 9,
     "historical:\"virtue\" \"training\" \"language models\"": 11,
     "historical:\"warmth\" \"sycophancy\"": 11
   },
-  "query_offset": 8
+  "query_offset": 20
 }
