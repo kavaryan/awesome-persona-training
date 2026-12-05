@@ -1,32 +1,32 @@
 {
-  "citation_offset": 0,
+  "citation_offset": 4,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
       "citing_total": 2,
-      "reference_offset": 50,
-      "references_total": 55,
+      "reference_offset": 0,
+      "references_total": 56,
       "status": "ok"
     },
     "1580f7b96d838e59": {
       "citing_page": 1,
-      "citing_total": 21,
+      "citing_total": 24,
       "reference_offset": 0,
       "references_total": 0,
       "status": "ok"
     },
     "2345c977f065b75b": {
-      "citing_page": 2,
-      "citing_total": 54,
+      "citing_page": 1,
+      "citing_total": 56,
       "reference_offset": 0,
-      "references_total": 18,
+      "references_total": 20,
       "status": "ok"
     },
     "2827342ea0ec2b77": {
       "citing_page": 1,
-      "citing_total": 1,
+      "citing_total": 2,
       "reference_offset": 0,
-      "references_total": 19,
+      "references_total": 23,
       "status": "ok"
     },
     "3339a5b9a648df0a": {
@@ -284,7 +284,7 @@
     "historical:\"character\" \"reward hacking\"": 11,
     "historical:\"character\" \"values\" \"language models\"": 11,
     "historical:\"ethical personas\"": 1,
-    "historical:\"identity\" \"finetuning\" \"misalignment\"": 11,
+    "historical:\"identity\" \"finetuning\" \"misalignment\"": 13,
     "historical:\"inoculation prompting\"": 1,
     "historical:\"moral\" \"self-reflection\" \"language models\"": 11,
     "historical:\"persona selection\"": 5,
@@ -302,8 +302,8 @@
     "historical:\"split personality training\"": 1,
     "historical:\"subliminal learning\"": 12,
     "historical:\"value training\" AND \"language models\"": 9,
-    "historical:\"virtue\" \"training\" \"language models\"": 11,
+    "historical:\"virtue\" \"training\" \"language models\"": 13,
     "historical:\"warmth\" \"sycophancy\"": 11
   },
-  "query_offset": 20
+  "query_offset": 4
 }
