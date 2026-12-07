@@ -1,5 +1,5 @@
 {
-  "citation_offset": 8,
+  "citation_offset": 12,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -58,22 +58,22 @@
       "status": "ok"
     },
     "424c363d655b268d": {
-      "citing_page": 1,
-      "citing_total": 61,
+      "citing_page": 2,
+      "citing_total": 65,
       "reference_offset": 0,
       "references_total": 48,
       "status": "ok"
     },
     "53d9d52167024e0c": {
       "citing_page": 1,
-      "citing_total": 21,
-      "reference_offset": 50,
-      "references_total": 59,
+      "citing_total": 23,
+      "reference_offset": 0,
+      "references_total": 60,
       "status": "ok"
     },
     "624bc42785e721bd": {
       "citing_page": 1,
-      "citing_total": 14,
+      "citing_total": 16,
       "reference_offset": 0,
       "references_total": 33,
       "status": "ok"
@@ -276,17 +276,17 @@
     }
   },
   "pages": {
-    "historical:\"alignment generalization\" AND values": 1,
+    "historical:\"alignment generalization\" AND values": 3,
     "historical:\"assistant axis\"": 3,
     "historical:\"assistant persona\" alignment": 1,
     "historical:\"character training\" AND (LLM OR \"language models\")": 3,
-    "historical:\"character\" \"constitution\"": 9,
+    "historical:\"character\" \"constitution\"": 11,
     "historical:\"character\" \"reward hacking\"": 13,
     "historical:\"character\" \"values\" \"language models\"": 13,
     "historical:\"ethical personas\"": 1,
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 13,
     "historical:\"inoculation prompting\"": 1,
-    "historical:\"moral\" \"self-reflection\" \"language models\"": 11,
+    "historical:\"moral\" \"self-reflection\" \"language models\"": 13,
     "historical:\"persona selection\"": 5,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
     "historical:\"persona vectors\"": 13,
@@ -296,7 +296,7 @@
     "historical:\"persona\" \"generalization\"": 13,
     "historical:\"persona\" \"honesty\"": 13,
     "historical:\"persona\" \"pretraining\"": 13,
-    "historical:\"personality\" \"alignment\"": 10,
+    "historical:\"personality\" \"alignment\"": 12,
     "historical:\"personality\" \"fine-tuning\" \"safety\"": 11,
     "historical:\"self-fulfilling\" AND misalignment": 13,
     "historical:\"split personality training\"": 1,
@@ -305,5 +305,5 @@
     "historical:\"virtue\" \"training\" \"language models\"": 13,
     "historical:\"warmth\" \"sycophancy\"": 11
   },
-  "query_offset": 16
+  "query_offset": 0
 }
