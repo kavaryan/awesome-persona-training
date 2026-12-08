@@ -1,5 +1,5 @@
 {
-  "citation_offset": 12,
+  "citation_offset": 16,
   "citations": {
     "0417caf70317e653": {
       "citing_page": 1,
@@ -94,9 +94,9 @@
     },
     "839fbce59fd67403": {
       "citing_page": 1,
-      "citing_total": 35,
+      "citing_total": 40,
       "reference_offset": 0,
-      "references_total": 40,
+      "references_total": 41,
       "status": "ok"
     },
     "84ba2d120d13534f": {
@@ -279,7 +279,7 @@
     "historical:\"alignment generalization\" AND values": 3,
     "historical:\"assistant axis\"": 3,
     "historical:\"assistant persona\" alignment": 1,
-    "historical:\"character training\" AND (LLM OR \"language models\")": 3,
+    "historical:\"character training\" AND (LLM OR \"language models\")": 5,
     "historical:\"character\" \"constitution\"": 11,
     "historical:\"character\" \"reward hacking\"": 13,
     "historical:\"character\" \"values\" \"language models\"": 13,
@@ -287,10 +287,10 @@
     "historical:\"identity\" \"finetuning\" \"misalignment\"": 13,
     "historical:\"inoculation prompting\"": 1,
     "historical:\"moral\" \"self-reflection\" \"language models\"": 13,
-    "historical:\"persona selection\"": 5,
+    "historical:\"persona selection\"": 7,
     "historical:\"persona training\" AND (LLM OR \"language models\")": 1,
     "historical:\"persona vectors\"": 13,
-    "historical:\"persona\" \"constitutional\"": 11,
+    "historical:\"persona\" \"constitutional\"": 13,
     "historical:\"persona\" \"drift\"": 13,
     "historical:\"persona\" \"emergent misalignment\"": 5,
     "historical:\"persona\" \"generalization\"": 13,
@@ -303,7 +303,7 @@
     "historical:\"subliminal learning\"": 12,
     "historical:\"value training\" AND \"language models\"": 9,
     "historical:\"virtue\" \"training\" \"language models\"": 13,
-    "historical:\"warmth\" \"sycophancy\"": 11
+    "historical:\"warmth\" \"sycophancy\"": 13
   },
-  "query_offset": 0
+  "query_offset": 12
 }
